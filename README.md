@@ -57,7 +57,7 @@ coworld upload-policy coworld-ecos:latest --name my-ecos-baseline \
 ```
 
 Players need their own inference credential or the Coworld native LLM sidecar
-(`COWORLD_LLM_ENABLED=true`, default `COWORLD_LLM_MODEL=anthropic/claude-haiku-4.5`
+(`COWORLD_LLM_ENABLED=true`, default `COWORLD_LLM_MODEL=anthropic/claude-haiku-5.5`
 on `ecos-player`) for prompt calls. Release certification seats `ecos-player`
 alongside `ecos-steward` and `ecos-opportunist`; offline Docker smoke
 (`tools/ci/docker_smoke.sh`) separately nominates scripted seats via
